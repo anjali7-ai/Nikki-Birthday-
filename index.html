@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Nikki ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600&display=swap');
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  min-height:100vh;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#1d1635,#43234e,#7c416e);
+  color:white;
+  overflow-x:hidden;
+  text-align:center;
+}
+
+.stars {
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  background-image:radial-gradient(white 1px,transparent 1px);
+  background-size:45px 45px;
+  opacity:.25;
+  animation:twinkle 4s infinite alternate;
+}
+
+@keyframes twinkle {
+  from {opacity:.12}
+  to {opacity:.4}
+}
+
+.screen {
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:30px 20px;
+  position:relative;
+  z-index:1;
+}
+
+h1 {
+  font-family:'Pacifico',cursive;
+  color:#ffd1ed;
+  font-size:clamp(38px,9vw,65px);
+  text-shadow:0 0 25px #ff8dcc;
+}
+
+.subtitle {
+  color:#f4d9f3;
+  margin:15px 0 28px;
+  line-height:1.8;
+}
+
+button {
+  background:linear-gradient(90deg,#ff80bb,#bd85ff);
+  border:none;
+  padding:15px 30px;
+  border-radius:40px;
+  color:white;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  box-shadow:0 0 25px #e48dff70;
+  transition:.3s;
+}
+
+button:hover { transform:scale(1.06); }
+
+.hidden { display:none !important; }
+
+.heart {
+  font-size:90px;
+  animation:heartbeat 1.2s infinite;
+  filter:drop-shadow(0 0 20px #ff7fbd);
+}
+
+@keyframes heartbeat {
+  50% { transform:scale(1.2); }
+}
+
+.card {
+  background:#ffffff13;
+  border:1px solid #ffffff30;
+  backdrop-filter:blur(12px);
+  padding:30px 23px;
+  border-radius:25px;
+  width:min(100%,500px);
+  box-shadow:0 10px 40px #0003;
+  margin:20px auto;
+}
+
+.card p {
+  line-height:2;
+  color:#f9e9f6;
+  margin-top:15px;
+}
+
+.cake {
+  font-size:95px;
+  margin:20px;
+  animation:bounce 2s infinite;
+}
+
+@keyframes bounce {
+  50% { transform:translateY(-12px); }
+}
+
+.section {
+  padding:55px 20px;
+  position:relative;
+  z-index:1;
+}
+
+.section h2 {
+  font-family:'Pacifico',cursive;
+  font-size:32px;
+  color:#ffd1ed;
+  margin-bottom:20px;
+}
+
+.memory-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:13px;
+  max-width:500px;
+  margin:25px auto;
+}
+
+.memory {
+  min-height:135px;
+  border-radius:20px;
+  background:linear-gradient(140deg,#ff9acb55,#c18aff55);
+  border:1px solid #ffffff40;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  gap:8px;
+  padding:15px;
+}
+
+.memory span { font-size:35px; }
+.memory small { color:#ffe8f7; }
+
+.letter {
+  font-size:14px;
+  text-align:left;
+  white-space:normal;
+}
+
+footer {
+  padding:35px 15px;
+  color:#f4c9e9;
+  font-size:13px;
+}
+
+.float {
+  position:fixed;
+  bottom:-40px;
+  animation:rise 7s linear forwards;
+  pointer-events:none;
+  z-index:5;
+}
+
+@keyframes rise {
+  to { transform:translateY(-110vh) rotate(360deg); opacity:0; }
+}
+
+.confetti {
+  position:fixed;
+  width:9px;
+  height:12px;
+  top:-20px;
+  z-index:10;
+  pointer-events:none;
+  animation:fall 3s linear forwards;
+}
+
+@keyframes fall {
+  to { transform:translateY(110vh) rotate(720deg); opacity:0; }
+}
+
+</style>
+</head>
+
+<body>
+<div class="stars"></div>
+
+<!-- WELCOME SCREEN -->
+<section class="screen" id="welcome">
+  <div class="heart">💗</div>
+  <h1>Hey Nikki!</h1>
+  <p class="subtitle">
+    Someone has prepared a little surprise for you...<br>
+    Are you ready to enter your magical world?
+  </p>
+  <button onclick="openSurprise()">Open Your Surprise ✨</button>
+</section>
+
+<!-- BIRTHDAY SCREEN -->
+<section class="screen hidden" id="birthday">
+  <p style="color:#ffd5ed">✨ A SPECIAL DAY FOR A SPECIAL PERSON ✨</p>
+  <h1>Happy Birthday</h1>
+  <h1>Nikki! ♡</h1>
+  <div class="cake">🎂</div>
+  <p class="subtitle">
+    May your life always sparkle with happiness,<br>
+    laughter, love and beautiful memories.
+  </p>
+  <button onclick="celebrate()">Make a Wish! 🥳</button>
+</section>
+
+<!-- MESSAGE -->
+<section class="section hidden" id="message">
+  <h2>A Little Message For You 💌</h2>
+  <div class="card">
+    <div style="font-size:40px">🌷</div>
+    <p class="letter">
+      Dear Nikki,<br><br>
+      Today is all about you! You deserve all the happiness
+      this beautiful world has to offer.<br><br>
+      May every new day bring you reasons to smile,
+      dreams to chase and wonderful memories to make.
+      Never stop being the amazing person you are.<br><br>
+      Keep shining, keep smiling and always remember
+      that you are special! 💗<br><br>
+      With lots of love,<br>
+      Your Friend ♡
+    </p>
+  </div>
+</section>
+
+<!-- MEMORIES -->
+<section class="section hidden" id="memories">
+  <h2>Little Things, Big Memories ✨</h2>
+  <p class="subtitle">A little collection of birthday magic!</p>
+
+  <div class="memory-grid">
+    <div class="memory"><span>🌸</span><small>Beautiful moments</small></div>
+    <div class="memory"><span>🦋</span><small>Endless happiness</small></div>
+    <div class="memory"><span>💞</span><small>Sweet memories</small></div>
+    <div class="memory"><span>🌈</span><small>Beautiful adventures</small></div>
+  </div>
+</section>
+
+<!-- ENDING -->
+<section class="section hidden" id="ending">
+  <div class="card">
+    <div style="font-size:55px">💖</div>
+    <h2>One Last Thing...</h2>
+    <p>
+      The world is a little more beautiful with you in it.
+      Have the most magical birthday ever, Nikki!
+    </p>
+    <br>
+    <h1 style="font-size:35px">Love You! ♡</h1>
+    <br>
+    <button onclick="celebrate()">Celebrate Again 🎉</button>
+  </div>
+</section>
+
+<footer>
+  Made with ♡ especially for Nikki
+  <br> A little website, a lot of love.
+</footer>
+
+<script>
+function openSurprise() {
+  document.getElementById('welcome').classList.add('hidden');
+
+  ['birthday','message','memories','ending'].forEach(id => {
+    document.getElementById(id).classList.remove('hidden');
+  });
+
+  celebrate();
+  setInterval(createFloat,700);
+}
+
+function createFloat() {
+  const el = document.createElement('div');
+  el.className = 'float';
+  el.textContent = ['💗','✨','💕','🌸','🦋'][Math.floor(Math.random()*5)];
+  el.style.left = Math.random()*100 + 'vw';
+  el.style.fontSize = (18+Math.random()*20)+'px';
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),7000);
+}
+
+function celebrate() {
+  for(let i=0;i<90;i++) {
+    const el = document.createElement('div');
+    el.className='confetti';
+    el.style.left=Math.random()*100+'vw';
+    el.style.background=['#ff9acb','#d6a5ff','#ffe58a','#ffffff'][Math.floor(Math.random()*4)];
+    el.style.animationDelay=Math.random()*1.5+'s';
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(),4500);
+  }
+}
+</script>
+
+</body>
+</html>
