@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +7,6 @@
 <meta name="theme-color" content="#581d36">
 <title>For Nikki ♡</title>
 
-<!-- Link preview when you send it on WhatsApp / Instagram etc. -->
 <meta property="og:title" content="For Nikki ♡">
 <meta property="og:description" content="A little surprise for someone special.">
 <meta property="og:image" content="https://anjali7-ai.github.io/Nikki-Birthday-/assets/nikki-flowers.jpg">
@@ -26,7 +26,6 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-
 html { scroll-behavior: smooth; }
 
 body {
@@ -38,7 +37,10 @@ body {
 }
 
 button { font: inherit; cursor: pointer; }
-button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+button:focus-visible, a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
 
 /* ---------- Opening envelope ---------- */
 .opening {
@@ -56,8 +58,11 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
   overflow-y: auto;
   transition: opacity 1s ease, visibility 1s ease;
 }
-.opening.hide { opacity: 0; visibility: hidden; pointer-events: none; }
-
+.opening.hide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
 .envelope-wrap { max-width: 380px; width: 100%; }
 
 .eyebrow {
@@ -92,16 +97,29 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
   z-index: 2;
 }
 .envelope.open:before { transform: rotateX(180deg); }
-.envelope:after { content: "♡"; color: var(--wine); font-size: 34px; z-index: 1; }
+.envelope:after {
+  content: "♡";
+  color: var(--wine);
+  font-size: 34px;
+  z-index: 1;
+}
 
 @keyframes envelopeFloat {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-8px); }
 }
 
-.open-title { color: white; font: 42px 'Great Vibes', cursive; margin-bottom: 12px; }
-.open-subtitle { color: #f5dfe0; font-size: 14px; line-height: 1.8; margin-bottom: 22px; }
-
+.open-title {
+  color: white;
+  font: 42px 'Great Vibes', cursive;
+  margin-bottom: 12px;
+}
+.open-subtitle {
+  color: #f5dfe0;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
 .countdown {
   color: #f2d9c7;
   font-size: 12px;
@@ -109,7 +127,6 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-
   margin-bottom: 24px;
   min-height: 18px;
 }
-
 .open-btn {
   border: 1px solid #f3d9c9;
   background: #fff7ef;
@@ -201,7 +218,6 @@ main.show { opacity: 1; }
   color: #9d596d;
   margin-top: 8px;
 }
-/* Hero entrance plays after the envelope opens */
 main.show .hero h1 { animation: titleIn 1.2s ease both; }
 main.show .hero .birthday { animation: titleIn 1.5s .2s ease both; }
 
@@ -300,8 +316,10 @@ main.show .hero .birthday { animation: titleIn 1.5s .2s ease both; }
   transition: transform .8s ease, box-shadow .8s ease;
   background: #ecd5d6;
 }
-.memory-image:hover { transform: scale(1.025); box-shadow: 0 25px 50px #592a3530; }
-
+.memory-image:hover {
+  transform: scale(1.025);
+  box-shadow: 0 25px 50px #592a3530;
+}
 .memory-copy { max-width: 420px; margin: auto; text-align: center; }
 .memory-copy .small {
   color: #a98650;
@@ -310,7 +328,11 @@ main.show .hero .birthday { animation: titleIn 1.5s .2s ease both; }
   text-transform: uppercase;
   margin-bottom: 14px;
 }
-.memory-copy h3 { font: 34px 'Playfair Display', serif; color: var(--wine); margin-bottom: 14px; }
+.memory-copy h3 {
+  font: 34px 'Playfair Display', serif;
+  color: var(--wine);
+  margin-bottom: 14px;
+}
 .memory-copy p { color: #6f5b60; font-size: 14px; line-height: 2; }
 .memory-copy .caption {
   margin-top: 14px;
@@ -350,8 +372,20 @@ main.show .hero .birthday { animation: titleIn 1.5s .2s ease both; }
   position: relative;
   overflow: hidden;
 }
-.wish-section .bow-left { position: absolute; left: 7%; top: 12%; font-size: 36px; opacity: .6; }
-.wish-section .bow-right { position: absolute; right: 7%; bottom: 12%; font-size: 36px; opacity: .6; }
+.wish-section .bow-left {
+  position: absolute;
+  left: 7%;
+  top: 12%;
+  font-size: 36px;
+  opacity: .6;
+}
+.wish-section .bow-right {
+  position: absolute;
+  right: 7%;
+  bottom: 12%;
+  font-size: 36px;
+  opacity: .6;
+}
 .wish-section .section-label { color: #e4c28c; }
 .wish-section h2 {
   color: #fff7ef;
@@ -367,7 +401,12 @@ main.show .hero .birthday { animation: titleIn 1.5s .2s ease both; }
   max-width: 340px;
   margin: 0 auto 25px;
 }
-.candle { font-size: 58px; display: block; margin: 15px auto; transition: transform .4s; }
+.candle {
+  font-size: 58px;
+  display: block;
+  margin: 15px auto;
+  transition: transform .4s;
+}
 .candle.flicker { animation: flicker 2.4s ease-in-out infinite; }
 .candle.blow { transform: scale(.8) rotate(-8deg); animation: none; }
 @keyframes flicker {
@@ -389,7 +428,6 @@ main.show .hero .birthday { animation: titleIn 1.5s .2s ease both; }
   transition: transform .3s ease;
 }
 .wish-btn:active { transform: scale(.96); }
-
 .wish-result {
   min-height: 45px;
   margin-top: 20px;
@@ -412,7 +450,13 @@ main.show .hero .birthday { animation: titleIn 1.5s .2s ease both; }
   position: relative;
   overflow: hidden;
 }
-.letter-section .corner-bow { position: absolute; top: 25px; right: 8%; font-size: 38px; opacity: .55; }
+.letter-section .corner-bow {
+  position: absolute;
+  top: 25px;
+  right: 8%;
+  font-size: 38px;
+  opacity: .55;
+}
 .letter {
   max-width: 520px;
   margin: 28px auto 0;
@@ -437,14 +481,27 @@ main.show .hero .birthday { animation: titleIn 1.5s .2s ease both; }
   margin-top: 22px;
 }
 .letter p:first-of-type { margin-top: 10px; }
-
 .letter .special { color: var(--wine); font-size: 19px; margin-top: 25px; }
-
 .signature {
   color: var(--wine);
   font: 34px/1.4 'Great Vibes', cursive;
   margin-top: 25px;
 }
+
+/* New surprise button */
+.photo-surprise-btn {
+  margin-top: 25px;
+  background: var(--wine);
+  color: var(--cream);
+  border: 0;
+  padding: 14px 24px;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  min-height: 44px;
+  box-shadow: 0 8px 20px #681f3a22;
+}
+.photo-surprise-btn:active { transform: scale(.97); }
 
 footer {
   background: #f2e5e2;
@@ -457,7 +514,11 @@ footer {
 }
 
 /* Scroll reveal */
-.reveal { opacity: 0; transform: translateY(24px); transition: opacity .9s ease, transform .9s ease; }
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .9s ease, transform .9s ease;
+}
 .reveal.visible { opacity: 1; transform: translateY(0); }
 
 @media (min-width: 760px) {
@@ -476,8 +537,66 @@ footer {
     transition-delay: 0s !important;
   }
 }
+
+/* New photo pop-up styling */
+.photo-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(40, 15, 28, .90);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.photo-modal.show { display: flex; }
+
+.photo-modal-content {
+  position: relative;
+  background: var(--cream);
+  padding: 22px;
+  border: 1px solid #e5cfb4;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 20px 60px #0005;
+  animation: photoPop .35s ease both;
+}
+@keyframes photoPop {
+  from { opacity: 0; transform: scale(.92) translateY(10px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+.photo-modal-content h2 {
+  color: var(--wine);
+  font: 28px 'Playfair Display', serif;
+  margin-bottom: 16px;
+}
+.photo-modal-content img {
+  display: block;
+  width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #f2e5e2;
+}
+.photo-modal-content p {
+  color: #7d5964;
+  font: italic 15px/1.7 'Playfair Display', serif;
+  margin-top: 14px;
+}
+.photo-close-btn {
+  margin-top: 18px;
+  background: var(--wine);
+  color: white;
+  border: 0;
+  padding: 12px 25px;
+  border-radius: 25px;
+  min-height: 44px;
+}
 </style>
 </head>
+
 <body>
 
 <div class="opening" id="opening">
@@ -529,7 +648,6 @@ footer {
   </p>
 </section>
 
-<!-- EDIT the .caption lines below with a real date, place or inside joke -->
 <section class="memory reveal">
   <span class="side-bow">🎀</span>
   <img class="memory-image" src="assets/nikki-flowers.jpg" alt="Nikki with flowers" loading="lazy">
@@ -575,7 +693,6 @@ footer {
   </div>
 </section>
 
-<!-- EDIT these reasons so they sound like you and Nikki -->
 <section class="section reveal">
   <div class="section-label">A few reasons</div>
   <h2>Why I'm grateful for you.</h2>
@@ -608,7 +725,6 @@ footer {
   <h2>Just for you, Nikki ♡</h2>
 
   <div class="letter" id="letter">
-
     <p>
       Dear Nikki,<br><br>I hope you always
       remember how special you are.
@@ -625,6 +741,11 @@ footer {
     </p>
 
     <div class="signature" id="signature">With lots of love,<br>Anjali ♡</div>
+
+    <!-- New photo surprise button -->
+    <button class="photo-surprise-btn" onclick="openPhotoSurprise()">
+      A LITTLE SURPRISE FOR YOU ♡
+    </button>
   </div>
 </section>
 
@@ -634,80 +755,28 @@ footer {
 
 </main>
 
+<!-- New photo pop-up -->
+<div class="photo-modal" id="photoSurprise" role="dialog" aria-modal="true" aria-label="A special photo surprise">
+  <div class="photo-modal-content">
+    <h2>Someone Special ♡</h2>
+
+    <img
+      src="assets/AMNSE S2_The Dark Side_Day 8 - 111725.jpeg"
+      alt="Someone special"
+    >
+
+    <p>A little picture to make you smile. ♡</p>
+
+    <button class="photo-close-btn" onclick="closePhotoSurprise()">
+      Close ♡
+    </button>
+  </div>
+</div>
+
 <script>
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* ---------- Countdown (hides itself once the birthday is over) ---------- */
 const BIRTHDAY = new Date(2026, 11, 19, 0, 0, 0);
 
-function updateCountdown() {
-  const el = document.getElementById("countdown");
-  const diff = BIRTHDAY - new Date();
-  if (diff > 0) {
-    const d = Math.floor(diff / 864e5);
-    const h = Math.floor((diff % 864e5) / 36e5);
-    const m = Math.floor((diff % 36e5) / 6e4);
-    el.textContent = `${d}d ${h}h ${m}m until your birthday`;
-  } else if (diff > -864e5) {
-    el.textContent = "Today is your day ♡";
-  } else {
-    el.textContent = "";
-  }
-}
-updateCountdown();
-setInterval(updateCountdown, 30000);
-
-/* ---------- Music ---------- */
-let audioContext = null;
-let musicTimer = null;
-let musicOn = false;
-let noteIndex = 0;
-let activeNotes = [];
-
-const melody = [
-  [261.63, 329.63, 392],
-  [293.66, 349.23, 440],
-  [261.63, 329.63, 392],
-  [220, 293.66, 369.99]
-];
-
-function playChord() {
-  if (!audioContext || !musicOn) return;
-
-  activeNotes.forEach(note => { try { note.stop(); } catch (e) {} });
-  activeNotes = [];
-
-  const chord = melody[noteIndex % melody.length];
-  noteIndex++;
-
-  chord.forEach((frequency, i) => {
-    const oscillator = audioContext.createOscillator();
-    const gain = audioContext.createGain();
-
-    oscillator.type = "sine";
-    oscillator.frequency.value = frequency;
-
-    gain.gain.setValueAtTime(.0001, audioContext.currentTime);
-    gain.gain.exponentialRampToValueAtTime(i === 0 ? .018 : .009, audioContext.currentTime + 1);
-    gain.gain.exponentialRampToValueAtTime(.0001, audioContext.currentTime + 3.8);
-
-    oscillator.connect(gain);
-    gain.connect(audioContext.destination);
-    oscillator.start();
-    oscillator.stop(audioContext.currentTime + 4);
-    activeNotes.push(oscillator);
-  });
-}
-
-function startMusic() {
-  try {
-    const AudioClass = window.AudioContext || window.webkitAudioContext;
-    if (!AudioClass) return;
-    if (!audioContext) audioContext = new AudioClass();
-    audioContext.resume();
-
-    musicOn = true;
-    clearInterval(musicTimer);
-    playChord();
-    musicTimer = setInterval(playChord, 3800);
-    document.getElementById("musicButton"
+function updateC
